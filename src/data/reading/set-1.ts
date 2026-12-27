@@ -277,6 +277,7 @@ export const READING_SET_1: ReadingPassage[] = [
         id: 'reading-letter-from-siem-reap-q4',
         type: 'multiple-choice',
         instruction: 'Choose the best summary of the letter.',
+        prompt: 'Which option best summarizes the letter?',
         options: [
           'Sophea complains about a disappointing trip to Siem Reap.',
           'Sophea describes an enjoyable short trip with unexpected highlights.',

@@ -123,7 +123,14 @@ describe('quiz grading helpers', () => {
     expect(getCorrectAnswerText(questions[0])).toBe('Hello');
     expect(getCorrectAnswerText(questions[2])).toBe('True');
     expect(getCorrectAnswerText(questions[3])).toContain('book → សៀវភៅ');
-    expect(getCorrectAnswerText({ ...questions[1], accepted: ['is', 'be'] })).toBe('is  (also accepted: be)');
+    expect(getCorrectAnswerText({
+      id: 'q-blank',
+      type: 'fill-blank',
+      prompt: 'She ___ a teacher.',
+      answer: 'is',
+      accepted: ['is', 'be'],
+      explanation: 'Use is with she.',
+    })).toBe('is  (also accepted: be)');
   });
 
   it('rotates matching options deterministically without losing any item', () => {

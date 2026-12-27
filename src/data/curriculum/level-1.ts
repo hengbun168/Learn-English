@@ -61,15 +61,15 @@ export const LEVEL_1_LESSONS: Lesson[] = [
       {
         id: 'a1-1-p2',
         type: 'matching',
-        instruction: 'Match each pronoun with the correct form of “to be”.',
-        prompt: 'Choose the matching verb form for each pronoun.',
+        instruction: 'Match each subject with the correct present simple verb.',
+        prompt: 'Choose the correct verb form for each subject.',
         pairs: [
           { left: 'I', right: 'am' },
           { left: 'She', right: 'is' },
-          { left: 'They', right: 'are' },
           { left: 'We', right: 'are' },
+          { left: 'He', right: 'works' },
         ],
-        explanation: 'I am; he/she/it is; you/we/they are.',
+        explanation: '“I” takes “am”; “she/he/it” takes “is” or a third-person “-s” verb; “you/we/they” take “are” or the base verb.',
       },
     ],
     quiz: [
@@ -192,7 +192,7 @@ export const LEVEL_1_LESSONS: Lesson[] = [
         type: 'word-order',
         instruction: 'Put the words in order to make a sentence.',
         prompt: 'Arrange the words to describe a sister.',
-        words: ['and', 'has', 'She', 'hair.', 'long', 'black'],
+        words: ['has', 'She', 'hair.', 'long', 'black'],
         answer: 'She has long black hair.',
         explanation: 'Subject (She) + verb (has) + description (long black hair). Adjectives come before the noun “hair”.',
       },

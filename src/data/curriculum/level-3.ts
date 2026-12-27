@@ -164,7 +164,7 @@ export const LEVEL_3_LESSONS: Lesson[] = [
         type: 'word-order',
         instruction: 'Put the words in order to make a sentence.',
         prompt: 'Arrange the words to tell a story.',
-        words: ['ringing', 'The', 'rang.', 'was', 'when', 'phone', 'we', 'sleeping,'],
+        words: ['We', 'were', 'sleeping,', 'when', 'the', 'phone', 'rang.'],
         answer: 'We were sleeping, when the phone rang.',
         explanation: 'Longer action in the past continuous (We were sleeping) + when + short action in the past simple (the phone rang).',
       },

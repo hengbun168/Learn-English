@@ -45,7 +45,7 @@ export const LEVEL_0_LESSONS: Lesson[] = [
       'W is called /ˈdʌbəl.juː/ — it sounds like “double-u”.',
     ],
     examples: [
-      { en: 'A, B, C, D, E, F, G…', km: 'A, B, C, D, E, F, G…' },
+      { en: 'A, B, C, D, E, F, G…', km: 'អក្សរ A–G ៖ A, B, C, D, E, F, G…' },
       { en: 'My name is Dara. D-A-R-A.', km: 'ឈ្មោះខ្ញុំគឺ ដារា។ D-A-R-A។' },
       { en: 'The word “book” has four letters: B-O-O-K.', km: 'ពាក្យ “book” មានអក្សរបួន៖ B-O-O-K។' },
       { en: '“A” is a capital letter and “a” is a lowercase letter.', km: '“A” ជាអក្សរធំ ហើយ “a” ជាអក្សរតូច។' },
