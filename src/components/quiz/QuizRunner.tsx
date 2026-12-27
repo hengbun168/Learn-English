@@ -114,7 +114,7 @@ function Fact({
 export function QuizRunner({ quizId }: { quizId: string }) {
   const quiz = getQuizById(quizId);
   const { data, hydrated, updateData } = useAcademy();
-  const { toast, info } = useToast();
+  const { toast } = useToast();
   const { cancel: cancelSpeech } = useSpeech();
 
   const [phase, setPhase] = useState<'start' | 'running' | 'result'>('start');

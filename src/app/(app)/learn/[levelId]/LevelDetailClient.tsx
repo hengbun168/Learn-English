@@ -16,7 +16,7 @@ import {
   Trophy,
 } from 'lucide-react';
 import type { LevelId } from '@/types';
-import { Badge, Card, LoadingState, ProgressBar, SectionHeading } from '@/components/ui/primitives';
+import { Badge, Card, LoadingState, SectionHeading } from '@/components/ui/primitives';
 import { LinkButton } from '@/components/ui/Button';
 import { useAcademy } from '@/components/providers/AcademyProvider';
 import { LEVELS, getLevel, getLessonsByLevel } from '@/data/curriculum';

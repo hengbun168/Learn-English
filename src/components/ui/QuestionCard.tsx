@@ -9,7 +9,7 @@ import { QuestionInput } from './QuestionInput';
 export interface QuestionCardProps {
   question: Question;
   value: AnswerValue | undefined;
-  onChange: (value: AnswerValue | undefined) => void;
+  onChange?: (value: AnswerValue | undefined) => void;
   /** practice = parent reveals with `revealed`; quiz = never reveals; review = always revealed and locked. */
   mode?: 'practice' | 'quiz' | 'review';
   revealed?: boolean;
@@ -59,7 +59,7 @@ export function QuestionCard({
       <QuestionInput
         question={question}
         value={value}
-        onChange={onChange}
+        onChange={onChange ?? (() => {})}
         disabled={locked}
         revealed={showFeedback}
         correct={correct}
