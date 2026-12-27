@@ -1,0 +1,98 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --c-surface: 248 250 252;
+  --c-card: 255 255 255;
+  --c-ink: 11 23 54;
+  --c-muted: 71 85 105;
+  --c-line: 226 232 240;
+  --c-soft: 241 245 249;
+}
+
+.dark {
+  --c-surface: 8 17 35;
+  --c-card: 15 27 51;
+  --c-ink: 241 245 249;
+  --c-muted: 156 170 193;
+  --c-line: 31 47 79;
+  --c-soft: 19 33 61;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    @apply bg-surface font-sans text-ink antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  ::selection {
+    background-color: rgb(37 99 235 / 0.18);
+  }
+
+  :focus-visible {
+    outline-color: #2563eb;
+  }
+
+  button,
+  a,
+  input,
+  select,
+  textarea {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  input[type='range'] {
+    accent-color: #2563eb;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .scrollbar-thin {
+    scrollbar-width: thin;
+    scrollbar-color: rgb(var(--c-line)) transparent;
+  }
+}
+
+@media print {
+  @page {
+    margin: 12mm;
+  }
+
+  body {
+    background: #ffffff !important;
+  }
+
+  body * {
+    visibility: hidden !important;
+  }
+
+  .certificate-print,
+  .certificate-print * {
+    visibility: visible !important;
+  }
+
+  .certificate-print {
+    position: fixed !important;
+    inset: 0 auto auto 0 !important;
+    width: 100% !important;
+    max-height: none !important;
+    margin: 0 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    overflow: visible !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+}
