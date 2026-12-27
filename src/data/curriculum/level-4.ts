@@ -282,6 +282,7 @@ export const LEVEL_4_LESSONS: Lesson[] = [
         id: 'b2-3-q1',
         type: 'multiple-choice',
         instruction: 'Choose the correct subject line for a job application.',
+        prompt: 'What should the subject line for a job application be?',
         options: [
           'Hello!!!',
           'Application for Marketing Assistant Position – Sopheak Chan',
